@@ -148,8 +148,7 @@ h2 {
 .project-content > :is(h1, h2, h3, p, ul, ol, blockquote),
 .game-content > :is(h1, h2, h3, p, ul, ol, blockquote) {
   max-width: 68ch;
-  margin-left: auto;
-  margin-right: auto;
+
 }
 
 .project-content h1,
@@ -172,7 +171,7 @@ h2 {
 .game-content h3 {
   font-size: 1.08rem;
   line-height: 1.55;
-  font-weight: 500;
+  font-weight: 550;
   margin-top: 1.25rem;
   margin-bottom: 0.9rem;
 }

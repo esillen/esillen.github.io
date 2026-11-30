@@ -2,10 +2,12 @@
 title: 'Candidate thesis: robot swarm logic framework'
 year: 2014
 description: A reusable software pattern for swarm robots, with motion and intersection algorithms.
-thumbnail: /assets/images/projects/candidate-thesis-robot-swarm-logic-framework/thumbnail_thumbnail.jpg
+thumbnail: /assets/images/projects/candidate-thesis-robot-swarm-logic-framework/cover_thumbnail.jpg
 ---
 
 # {{ page.title }}
+
+<a class="portfolio-image-link" href="{{ site.baseurl }}/assets/images/projects/candidate-thesis-robot-swarm-logic-framework/cover.jpg"><img src="{{ site.baseurl }}/assets/images/projects/candidate-thesis-robot-swarm-logic-framework/cover_thumbnail.jpg" alt="Swarm robots on a marked tiled floor" loading="lazy"></a>
 
 For my 2014 candidate thesis, I designed a reusable software structure for robot swarms. Each robot has a **Communication** component for exchanging messages, **Motion Control** for its hardware and positioning, and a mission-specific **Brain** that runs algorithms. The robot-specific parts can be replaced without rewriting the swarm behavior.
 

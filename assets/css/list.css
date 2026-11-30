@@ -1,5 +1,3 @@
----
----
 .portfolio-list > ul,
 .projects-list > ul,
 .games-list > ul {
@@ -22,7 +20,7 @@
   min-height: 150px;
   width: 100%;
   border: 3px solid #17252b;
-  background-image: url('{{site.baseurl}}/assets/images/backgrounds/blue_noise.png');
+  background-image: url('../images/backgrounds/blue_noise.png');
   color: white;
 }
 
